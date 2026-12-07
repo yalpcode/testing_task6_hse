@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.idea/
+.DS_Store
+/reports/static-analysis.md
+/Task-6.zip
